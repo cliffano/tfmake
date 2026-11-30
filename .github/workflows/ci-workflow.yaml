@@ -13,5 +13,5 @@ jobs:
       - uses: cliffano/command-docker-action@v2.1.0
         with:
           command: 'make deps ci'
-          image: cliffano/studio:4.0.0
+          image: cliffano/studio:4.1.1
           shell: bash
